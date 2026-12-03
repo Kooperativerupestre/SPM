@@ -1,0 +1,14 @@
+services:
+  dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+      - cargo-target:/workspace/target
+    stdin_open: true
+    tty: true
+
+volumes:
+  cargo-target:

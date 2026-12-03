@@ -1,0 +1,10 @@
+# Project-wide instructions
+
+- The project language is English. Write source code, comments, documentation,
+  tests, and user-facing project text in English.
+- Before creating a commit, read `CONTRIBUTING.md` and follow its commit message
+  requirements, including the format, allowed type, meaningful scope, imperative
+  mood, and concise lowercase description.
+- Before declaring a commit complete, compile the project and run its tests.
+  Report the validation commands and their results; do not claim the commit is
+  complete if either validation fails or was not run.

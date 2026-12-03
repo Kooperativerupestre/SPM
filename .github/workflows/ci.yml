@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build CI Docker image
+        run: docker build --file docker/Dockerfile.ci --tag spm-ci .
+
+      - name: Run workspace tests
+        run: docker run --rm spm-ci
